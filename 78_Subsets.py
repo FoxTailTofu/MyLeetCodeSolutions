@@ -17,7 +17,16 @@ class Solution:
 
         dfs(0)
         return result
-    
+
+    def subsets_ai_copy_once(self, nums):
+        result = [[]]
+
+        for n in nums:
+            for i in range(len(result)):
+                result.append(result[i] + [n]) # what
+
+        return result
+
     # So many array copy ahh ass code, also it's not recursive
     def subsets_my_solution(self, nums: list[int]) -> list[list[int]]:
         result = [[]]
@@ -31,4 +40,4 @@ class Solution:
             result = temp.copy()
         return result
 
-print(Solution().subsets_recursive([1,2,3]))
+print(Solution().subsets_my_solution_copy_once([1,2,3]))
