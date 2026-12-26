@@ -21,6 +21,7 @@ class Solution:
         if preorder == []:
             return None
 
+        # TLDR: use preorder to find root, use inorder to find the length of left tree
         def build(preo: list[int], ino: list[int]):
             if preo == []:
                 return None
